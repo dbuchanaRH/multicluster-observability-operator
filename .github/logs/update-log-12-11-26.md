@@ -1,0 +1,123 @@
+### Generated logs from GitHub Action: [48889277183](https://github.com/dbuchanaRH/multicluster-observability-operator/actions/runs/48889277183)
+
+- go: downloading github.com/prometheus/prometheus v0.317.0
+- go: downloading github.com/openshift/hypershift/api v0.0.0-20261211165046-9b5ce339b47f
+- go: downloading github.com/openshift/hypershift v0.1.89
+- go: downloading k8s.io/apimachinery v0.37.4
+- go: downloading k8s.io/client-go v0.37.4
+- go: downloading github.com/golang-jwt/jwt/v5 v5.4.0
+- go: downloading k8s.io/api v0.37.4
+- go: downloading github.com/openshift/api v0.0.0-20261211164103-af5d93487e0a
+- go: downloading github.com/openshift/library-go v0.0.0-20261204193326-b4b59726a7c4
+- go: downloading k8s.io/apiextensions-apiserver v0.37.4
+- go: downloading k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
+- go: downloading k8s.io/kubectl v0.37.4
+- go: downloading github.com/stolostron/observatorium-operator v0.0.0-20261207142427-0b5c0e1d108c
+- go: downloading github.com/cloudflare/cfssl v1.7.2
+- go: downloading k8s.io/component-base v0.37.4
+- go: downloading github.com/onsi/ginkgo/v2 v2.36.0
+- go: downloading github.com/onsi/gomega v1.45.0
+- go: downloading github.com/prometheus/alertmanager v0.35.1
+- go: downloading golang.org/x/sys v0.51.0
+- go: downloading github.com/grafana/regexp v0.0.0-20261125153703-2a302228d4e4
+- go: downloading golang.org/x/text v0.45.0
+- go: downloading golang.org/x/term v0.49.0
+- go: downloading go.opentelemetry.io/otel v1.48.0
+- go: downloading go.opentelemetry.io/otel/trace v1.48.0
+- go: downloading github.com/google/gnostic-models v0.7.3
+- go: downloading golang.org/x/net v0.65.0
+- go: downloading k8s.io/kube-openapi v0.0.0-20261124193638-7c5f465a2be7
+- go: downloading k8s.io/apiserver v0.37.4
+- go: downloading k8s.io/kube-aggregator v0.37.4
+- go: downloading github.com/google/certificate-transparency-go v1.5.0
+- go: downloading github.com/zmap/zcrypto v0.0.0-20261211194025-ad9283931e73
+- go: downloading github.com/go-openapi/strfmt v0.27.5
+- go: downloading open-cluster-management.io/sdk-go v1.5.1
+- go: downloading golang.org/x/exp v0.0.0-20261211212107-2c960c75c82f
+- go: downloading github.com/go-openapi/swag v0.29.3
+- go: downloading github.com/go-openapi/validate v1.0.4
+- go: downloading go.opentelemetry.io/otel/metric v1.48.0
+- go: downloading golang.org/x/crypto v0.61.0
+- go: downloading google.golang.org/grpc v1.86.0
+- go: downloading github.com/weppos/publicsuffix-go v0.50.4
+- go: downloading go.opentelemetry.io/otel/sdk v1.48.0
+- go: downloading github.com/aws/aws-sdk-go-v2 v1.49.1
+- go: downloading github.com/aws/aws-sdk-go-v2/credentials v1.21.11
+- go: downloading github.com/aws/aws-sdk-go-v2/config v1.33.30
+- go: downloading github.com/aws/aws-sdk-go-v2/service/sts v1.56.1
+- go: downloading github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.1
+- go: downloading google.golang.org/api v0.318.0
+- go: downloading github.com/go-openapi/swag/cmdutils v0.29.3
+- go: downloading github.com/go-openapi/swag/conv v0.29.3
+- go: downloading github.com/go-openapi/swag/fileutils v0.29.3
+- go: downloading github.com/go-openapi/swag/jsonname v0.29.3
+- go: downloading github.com/go-openapi/swag/jsonutils v0.29.3
+- go: downloading github.com/go-openapi/swag/loading v0.29.3
+- go: downloading github.com/go-openapi/swag/mangling v0.29.3
+- go: downloading github.com/go-openapi/swag/netutils v0.29.3
+- go: downloading github.com/go-openapi/swag/stringutils v0.29.3
+- go: downloading github.com/go-openapi/swag/typeutils v0.29.3
+- go: downloading github.com/go-openapi/swag/yamlutils v0.29.3
+- go: downloading github.com/go-openapi/jsonpointer v1.0.4
+- go: downloading github.com/go-openapi/loads v0.25.5
+- go: downloading github.com/go-openapi/spec v1.0.2
+- go: downloading golang.org/x/tools v0.54.0
+- go: downloading go.opentelemetry.io/auto/sdk v1.2.2
+- go: downloading go.opentelemetry.io/auto v0.25.0
+- go: downloading github.com/miekg/dns v1.1.74
+- go: downloading github.com/tjhop/slog-gokit v0.2.3
+- go: downloading go.opentelemetry.io/contrib/propagators/autoprop v0.73.0
+- go: downloading go.opentelemetry.io/otel/bridge/opentracing v1.48.0
+- go: downloading go.opentelemetry.io/contrib v1.48.0
+- go: downloading github.com/aws/smithy-go v1.29.0
+- go: downloading github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.13
+- go: downloading github.com/aws/aws-sdk-go-v2/service/sso v1.40.0
+- go: downloading github.com/aws/aws-sdk-go-v2/service/ssooidc v1.45.0
+- go: downloading github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.16
+- go: downloading github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.28
+- go: downloading github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.16
+- go: downloading github.com/Azure/azure-sdk-for-go/sdk/internal v1.13.1
+- go: downloading cloud.google.com/go/compute v1.76.0
+- go: downloading cloud.google.com/go/auth v0.24.6
+- go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0
+- go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb
+- go: downloading google.golang.org/genproto v0.0.0-20261208174415-ec42e8b014cb
+- go: downloading go.opentelemetry.io/contrib/propagators/aws v1.48.0
+- go: downloading go.opentelemetry.io/contrib/propagators/b3 v1.48.0
+- go: downloading go.opentelemetry.io/contrib/propagators/jaeger v1.48.0
+- go: downloading go.opentelemetry.io/contrib/propagators/ot v1.48.0
+- go: downloading github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16
+- go: downloading github.com/google/pprof v0.0.0-20261211003111-86669d442c0a
+- go: downloading github.com/googleapis/gax-go/v2 v2.27.1
+- go: downloading github.com/googleapis/enterprise-certificate-proxy v0.3.26
+- go: downloading golang.org/x/mod v0.44.0
+- go: github.com/zmap/zcrypto@v0.0.0-20261211194025-ad9283931e73 requires go >= 1.27.0; switching to go1.27.5
+- go: downloading go1.27.5 (linux/amd64)
+- go: all: module cloud.google.com/go/auth@upgrade found (v0.24.6), but does not contain package cloud.google.com/go/auth/internal/trustboundary
+- go: all: module github.com/prometheus/procfs@upgrade found (v0.23.0), but does not contain package github.com/prometheus/procfs/internal/util
+- go: all: module github.com/prometheus/prometheus@upgrade found (v0.317.0), but does not contain package github.com/prometheus/prometheus/tsdb/errors
+- go: all: module golang.org/x/tools@upgrade found (v0.54.0), but does not contain package golang.org/x/tools/internal/aliases
+- go: all: module golang.org/x/tools@upgrade found (v0.54.0), but does not contain package golang.org/x/tools/internal/gcimporter
+- go: all: module k8s.io/api@upgrade found (v0.37.4), but does not contain package k8s.io/api/autoscaling/v2beta1
+- go: all: module k8s.io/api@upgrade found (v0.37.4), but does not contain package k8s.io/api/autoscaling/v2beta2
+- go: all: module k8s.io/api@upgrade found (v0.37.4), but does not contain package k8s.io/api/scheduling/v1alpha1
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/applyconfigurations/autoscaling/v2beta1
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/applyconfigurations/autoscaling/v2beta2
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/applyconfigurations/scheduling/v1alpha1
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/informers/autoscaling/v2beta1
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/informers/autoscaling/v2beta2
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/informers/scheduling/v1alpha1
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/kubernetes/typed/autoscaling/v2beta1
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/kubernetes/typed/autoscaling/v2beta1/fake
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/kubernetes/typed/autoscaling/v2beta2
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/kubernetes/typed/autoscaling/v2beta2/fake
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/kubernetes/typed/scheduling/v1alpha1
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/kubernetes/typed/scheduling/v1alpha1/fake
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/listers/autoscaling/v2beta1
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/listers/autoscaling/v2beta2
+- go: all: module k8s.io/client-go@upgrade found (v0.37.4), but does not contain package k8s.io/client-go/listers/scheduling/v1alpha1
+- go: all: module k8s.io/kube-openapi@upgrade found (v0.0.0-20261124193638-7c5f465a2be7), but does not contain package k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json
+- go: all: module open-cluster-management.io/addon-framework@upgrade found (v1.4.0), but does not contain package open-cluster-management.io/addon-framework/pkg/addonmanager/controllers/cmamanagedby
+
+#### Failed to update the outdated go modules dependencies successfully. Manual updating is needed to resolve the dependecies issue.
+---
