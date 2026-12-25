@@ -1,0 +1,74 @@
+### Generated logs from GitHub Action: [51786683658](https://github.com/dbuchanaRH/multicluster-observability-operator/actions/runs/51786683658)
+
+- go: downloading github.com/prometheus/common v0.75.0
+- go: downloading github.com/openshift/hypershift/api v0.0.0-20261224184540-83195fd9adc0
+- go: downloading github.com/openshift/api v0.0.0-20261222181903-40a487067b99
+- go: downloading github.com/openshift/library-go v0.0.0-20261222145646-e1d62f271d8e
+- go: downloading github.com/openshift/client-go v0.0.0-20261218164314-e5b10d028de2
+- go: downloading github.com/stolostron/observatorium-operator v0.0.0-20261218145528-8f643ed694c3
+- go: downloading github.com/onsi/ginkgo/v2 v2.40.2
+- go: downloading github.com/onsi/gomega v1.47.4
+- go: downloading github.com/go-openapi/strfmt v0.28.2
+- go: downloading github.com/zmap/zcrypto v0.0.0-20261221231705-ba7ada0b0900
+- go: downloading golang.org/x/exp v0.0.0-20261221221335-b60be12c2001
+- go: downloading github.com/go-openapi/errors v0.23.0
+- go: downloading github.com/go-openapi/swag v0.31.0
+- go: downloading github.com/go-openapi/validate v1.1.0
+- go: downloading github.com/go-openapi/swag/cmdutils v0.31.0
+- go: downloading github.com/go-openapi/swag/conv v0.31.0
+- go: downloading github.com/go-openapi/swag/fileutils v0.31.0
+- go: downloading github.com/go-openapi/swag/jsonname v0.31.0
+- go: downloading github.com/go-openapi/swag/jsonutils v0.31.0
+- go: downloading github.com/go-openapi/swag/loading v0.31.0
+- go: downloading github.com/go-openapi/swag/mangling v0.31.0
+- go: downloading github.com/go-openapi/swag/netutils v0.31.0
+- go: downloading github.com/go-openapi/swag/stringutils v0.31.0
+- go: downloading github.com/go-openapi/swag/yamlutils v0.31.0
+- go: downloading github.com/go-openapi/swag/typeutils v0.31.0
+- go: downloading github.com/go-openapi/analysis v1.0.5
+- go: downloading github.com/go-openapi/loads v0.27.0
+- go: downloading github.com/aws/aws-sdk-go-v2 v1.51.2
+- go: downloading github.com/aws/aws-sdk-go-v2/config v1.34.3
+- go: downloading github.com/aws/aws-sdk-go-v2/credentials v1.22.3
+- go: downloading github.com/aws/aws-sdk-go-v2/service/sts v1.57.3
+- go: downloading github.com/aws/smithy-go v1.32.1
+- go: downloading github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.17
+- go: downloading github.com/aws/aws-sdk-go-v2/service/sso v1.41.3
+- go: downloading github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.3
+- go: downloading github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.20
+- go: downloading github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.20
+- go: downloading github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.32
+- go: downloading google.golang.org/genproto v0.0.0-20261221170044-6871568f69e5
+- go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261221170044-6871568f69e5
+- go: downloading github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.20
+- go: github.com/openshift/hypershift/api@v0.0.0-20261224184540-83195fd9adc0 requires go >= 1.27.0; switching to go1.27.5
+- go: all: module cloud.google.com/go/auth@upgrade found (v0.24.8), but does not contain package cloud.google.com/go/auth/internal/trustboundary
+- go: all: module github.com/go-openapi/analysis@upgrade found (v1.0.5), but does not contain package github.com/go-openapi/analysis/internal/debug
+- go: all: module github.com/prometheus/procfs@upgrade found (v0.23.0), but does not contain package github.com/prometheus/procfs/internal/util
+- go: all: module github.com/prometheus/prometheus@upgrade found (v0.317.0), but does not contain package github.com/prometheus/prometheus/tsdb/errors
+- go: all: module golang.org/x/tools@upgrade found (v0.54.0), but does not contain package golang.org/x/tools/internal/aliases
+- go: all: module golang.org/x/tools@upgrade found (v0.54.0), but does not contain package golang.org/x/tools/internal/gcimporter
+- go: all: module k8s.io/api@upgrade found (v0.38.0), but does not contain package k8s.io/api/apidiscovery/v2beta1
+- go: all: module k8s.io/api@upgrade found (v0.38.0), but does not contain package k8s.io/api/autoscaling/v2beta1
+- go: all: module k8s.io/api@upgrade found (v0.38.0), but does not contain package k8s.io/api/autoscaling/v2beta2
+- go: all: module k8s.io/api@upgrade found (v0.38.0), but does not contain package k8s.io/api/scheduling/v1alpha1
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/applyconfigurations/autoscaling/v2beta1
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/applyconfigurations/autoscaling/v2beta2
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/applyconfigurations/scheduling/v1alpha1
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/informers/autoscaling/v2beta1
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/informers/autoscaling/v2beta2
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/informers/scheduling/v1alpha1
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/kubernetes/typed/autoscaling/v2beta1
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/kubernetes/typed/autoscaling/v2beta1/fake
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/kubernetes/typed/autoscaling/v2beta2
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/kubernetes/typed/autoscaling/v2beta2/fake
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/kubernetes/typed/scheduling/v1alpha1
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/kubernetes/typed/scheduling/v1alpha1/fake
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/listers/autoscaling/v2beta1
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/listers/autoscaling/v2beta2
+- go: all: module k8s.io/client-go@upgrade found (v0.38.0), but does not contain package k8s.io/client-go/listers/scheduling/v1alpha1
+- go: all: module k8s.io/kube-openapi@upgrade found (v0.0.0-20261124193638-7c5f465a2be7), but does not contain package k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json
+- go: all: module open-cluster-management.io/addon-framework@upgrade found (v1.4.0), but does not contain package open-cluster-management.io/addon-framework/pkg/addonmanager/controllers/cmamanagedby
+
+#### Failed to update the outdated go modules dependencies successfully. Manual updating is needed to resolve the dependecies issue.
+---
